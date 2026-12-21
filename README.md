@@ -1,5 +1,8 @@
 # Workforce readiness dashboard
 
+**[Karl Davis · All 10 projects](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio)**  
+[Ellie Receptionist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/ellie) · [AI Research Workflow](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/research) · [n8n Waitlist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/waitlist) · [Zayis Business Tools](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/zayis)
+
 [View workforce readiness report](dashboard/Workforce_readiness_dashboard.pdf)
 
 **Which part of a workforce program needs attention before the next apprenticeship intake?** This dashboard brings training readiness, certification progress and strategic partnerships into a management review.
