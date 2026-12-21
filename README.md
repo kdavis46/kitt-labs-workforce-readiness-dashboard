@@ -1,6 +1,6 @@
 # Workforce readiness dashboard
 
-[Open the Power BI report as a PDF](Workforce_readiness_dashboard.pdf)
+[View workforce readiness report](dashboard/Workforce_readiness_dashboard.pdf)
 
 **Which part of a workforce program needs attention before the next apprenticeship intake?** This dashboard brings training readiness, certification progress and strategic partnerships into a management review.
 
