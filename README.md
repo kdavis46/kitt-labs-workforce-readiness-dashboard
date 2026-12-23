@@ -1,11 +1,16 @@
 # Workforce readiness dashboard
 
-**[Karl Davis · Project portfolio](https://github.com/kdavis46)**  
-[Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder) · [Ellie Receptionist](https://github.com/kdavis46/ellie-receptionist) · [n8n Waitlist](https://github.com/kdavis46/n8n-waitlist-automation) · [Zayis Business Tools](https://github.com/kdavis46/zayis-business-tools)
-
 [View workforce readiness report](dashboard/Workforce_readiness_dashboard.pdf)
 
 **Which part of a workforce program needs attention before the next apprenticeship intake?** This dashboard brings training readiness, certification progress and strategic partnerships into a management review.
+
+![Workforce and apprenticeship readiness](preview.jpg)
+
+## What the report shows
+
+The four program counts add up to 812 participants (500 + 200 + 100 + 12). The pilot accounts for 61.6% of that total. Confirm whether people appear in multiple programs before treating reach as a unique headcount.
+
+Of six milestones, two are complete, three are in progress and one is planned. The report lists certification as in progress and funding eligibility as pending. Review the three open milestones with program owners before forecasting funding.
 
 ## How to use the report
 
@@ -19,4 +24,4 @@
 
 For a staffing discussion, establish the cohort and reporting date first. Count people separately from credentials because one participant can earn multiple certifications. Confirm available placements before treating readiness as an employment outcome.
 
-**Tools** · PostgreSQL, SQL, Power BI and DAX. The PDF is a static export for readers without Power BI Desktop.
+This repository contains a static Power BI export. The underlying model and participant records are excluded.
